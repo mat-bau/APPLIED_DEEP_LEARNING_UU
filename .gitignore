@@ -1,4 +1,5 @@
 **/.venv/
 **/*.csv
 **/*.h5
-**/.vscode/*.mp4
+**/.vscode/
+**/*.mp4
