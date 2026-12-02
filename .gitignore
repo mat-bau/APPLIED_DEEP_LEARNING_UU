@@ -3,3 +3,9 @@
 **/*.h5
 **/.vscode/
 **/*.mp4
+
+**/*.tar.gz
+**/annotations.tar.gz
+**/annotations
+**/images
+**/*.keras
